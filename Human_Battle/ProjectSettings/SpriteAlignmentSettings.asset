@@ -1,0 +1,136 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 53
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 151cbea59bf633f4089715534eaf09f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp-Editor::GraphicsTools.Editor.SpriteAlignmentSettingsSO
+  folder: Assets/01.Graphics/Units/Cowboy
+  referenceGuid: dc2e06bc3ce469b4783cd40df835f280
+  referencePixelsPerUnit: 724
+  entries:
+  - guid: bd0441f0f2e9a4e4db1795f6fcab12c1
+    included: 1
+    waist: {x: 556, y: 460}
+    hasWaist: 1
+    uniformScale: 1
+    offset: {x: 0, y: 0}
+  - guid: 77ed2fd6fbb8b1345ac14d79d70224fb
+    included: 0
+    waist: {x: 0, y: 0}
+    hasWaist: 0
+    uniformScale: 1
+    offset: {x: 0, y: 0}
+  - guid: 13dd0932c5f02e34386ffc38767b2f67
+    included: 1
+    waist: {x: 503.44385, y: 391.6671}
+    hasWaist: 1
+    uniformScale: 1
+    offset: {x: 0, y: 0}
+  - guid: 60a6e5337d4ab0e4db6b0f3996be58a2
+    included: 1
+    waist: {x: 447.23834, y: 433.6729}
+    hasWaist: 1
+    uniformScale: 0.9
+    offset: {x: 0, y: 0}
+  - guid: c26ee74b3f9a8514e95f8fdf94768824
+    included: 1
+    waist: {x: 476.7067, y: 398.37238}
+    hasWaist: 1
+    uniformScale: 1
+    offset: {x: 0, y: 0}
+  - guid: 9a34bc0797447e94585be168b53a77ef
+    included: 1
+    waist: {x: 210, y: 160}
+    hasWaist: 1
+    uniformScale: 1
+    offset: {x: 0, y: 0}
+  - guid: ce9029caffee2394f869b79aebed867e
+    included: 1
+    waist: {x: 0, y: 0}
+    hasWaist: 0
+    uniformScale: 1
+    offset: {x: 0, y: 0}
+  - guid: b0a3fbad360922b4b8fa656eb1701208
+    included: 1
+    waist: {x: 226.18182, y: 140.88637}
+    hasWaist: 1
+    uniformScale: 0.9
+    offset: {x: 9.898306, y: -6.1864414}
+  - guid: e93e967efaeb6a8479457f3c19dbe458
+    included: 1
+    waist: {x: 163.14902, y: 152.83018}
+    hasWaist: 1
+    uniformScale: 1.11
+    offset: {x: 18.628597, y: -4.754246}
+  - guid: bfdde1b549ee1984c80475dc6bca789d
+    included: 1
+    waist: {x: 238.89119, y: 159.01619}
+    hasWaist: 1
+    uniformScale: 1
+    offset: {x: 0.049227715, y: -18.575731}
+  - guid: e4c4652f8807b1644832bea5d56b6d82
+    included: 1
+    waist: {x: 205.94444, y: 143.66919}
+    hasWaist: 1
+    uniformScale: 0.9
+    offset: {x: 2.474576, y: -4.949153}
+  - guid: 8892eb52ed87f5040b44e0e2f3a5762d
+    included: 0
+    waist: {x: 0, y: 0}
+    hasWaist: 0
+    uniformScale: 1
+    offset: {x: 0, y: 0}
+  - guid: d1751236acd2761468fb84817e973c46
+    included: 1
+    waist: {x: 215.5404, y: 146.20708}
+    hasWaist: 1
+    uniformScale: 0.9
+    offset: {x: 6.1864405, y: -3.7118645}
+  - guid: dc2e06bc3ce469b4783cd40df835f280
+    included: 1
+    waist: {x: 533.3808, y: 440.84305}
+    hasWaist: 1
+    uniformScale: 1
+    offset: {x: 0, y: 0}
+  - guid: 13dd789d7f1dc9843a2bb7271dd5901a
+    included: 1
+    waist: {x: 0, y: 0}
+    hasWaist: 0
+    uniformScale: 1
+    offset: {x: 0, y: 0}
+  - guid: 5f09b109b85afc946b1e1ab411b626f0
+    included: 1
+    waist: {x: 594.8534, y: 351.8368}
+    hasWaist: 1
+    uniformScale: 1.125
+    offset: {x: 6.732379, y: 8.073722}
+  - guid: 65fd43a585edf7e4694c32f923f9fc3b
+    included: 1
+    waist: {x: 586.2727, y: 312.99496}
+    hasWaist: 1
+    uniformScale: 1.125
+    offset: {x: -1.6976557, y: -40.101677}
+  backups:
+  - guid: 5f09b109b85afc946b1e1ab411b626f0
+    spriteId: a6d6c38bca7340d70800000000000000
+    pixelsPerUnit: 603.3333
+    pivot: {x: 0.4316201, y: 0.24251136}
+    alignment: 9
+  - guid: dc2e06bc3ce469b4783cd40df835f280
+    spriteId: 70c1eeedcad4f9490800000000000000
+    pixelsPerUnit: 724
+    pivot: {x: 0.48416838, y: 0.264855}
+    alignment: 9
+  - guid: 65fd43a585edf7e4694c32f923f9fc3b
+    spriteId: 14bb81e915e62d160800000000000000
+    pixelsPerUnit: 603.3333
+    pivot: {x: 0.45039147, y: 0.27875054}
+    alignment: 9

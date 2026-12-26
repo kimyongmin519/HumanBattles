@@ -1,0 +1,24 @@
+@HumanBattleServer_HostAddress = http://localhost:5198
+@token = REPLACE_WITH_LOGIN_TOKEN
+
+### 공통 덱 저장: 보유한 유닛의 unitDefinitionId를 사용한다.
+PUT {{HumanBattleServer_HostAddress}}/api/units/deck
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"unitDefinitionIds": [2, 1]}
+
+### 공통 덱 조회
+GET {{HumanBattleServer_HostAddress}}/api/units/deck
+Authorization: Bearer {{token}}
+
+### 랜덤 상대 덱 조회
+POST {{HumanBattleServer_HostAddress}}/api/matchmaking
+Authorization: Bearer {{token}}
+
+### 덱 해제 (매칭 후보에서 제외)
+PUT {{HumanBattleServer_HostAddress}}/api/units/deck
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"unitDefinitionIds": []}

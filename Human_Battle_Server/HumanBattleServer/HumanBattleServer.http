@@ -1,0 +1,17 @@
+@host = http://localhost:5198
+
+GET {{host}}/weatherforecast/
+Accept: application/json
+
+###토큰들
+@JackenToken = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwidW5pcXVlX25hbWUiOiJKYWNrZW41MTkiLCJuaWNrbmFtZSI6IuyerOy8hCIsImp0aSI6IjdlMDdmZWU1LTFjZjctNGM1MS1iNTAyLTFiMGFiZmIyZmM0MCIsImV4cCI6MTc5ODI4MzMyNiwiaXNzIjoiSHVtYW5CYXR0bGVTZXJ2ZXIiLCJhdWQiOiJIdW1hbkJhdHRsZUNsaWVudCJ9.Fr2LdRapRIBvUd9VSwwY40PVSvotDiQGbGuRRfF1NEQ
+
+###로그인 테스트
+POST {{host}}/api/Auth/login
+Content-Type: application/json
+
+{"username":  "Jacken519", "password":  "qw12er!?"}
+
+###테스트 출력
+GET {{host}}/api/units/definitions
+Authorization: Bearer {{JackenToken}}

@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsTestProject>true</IsTestProject>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <PropertyGroup Condition="Exists('../../Human_Battle/Assets/Scripts/Networking/GuildChatConnection.cs')">
+    <DefineConstants>$(DefineConstants);UNITY_CLIENT_TRANSPORT_AVAILABLE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="MSTest.TestAdapter" Version="3.6.4" />
+    <PackageReference Include="MSTest.TestFramework" Version="3.6.4" />
+    <PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="10.0.16" Condition="Exists('../../Human_Battle/Assets/Scripts/Networking/GuildChatConnection.cs')" />
+    <Compile Include="../../Human_Battle/Assets/Scripts/Networking/GuildChatConnection.cs" Link="Client/GuildChatConnection.cs" Condition="Exists('../../Human_Battle/Assets/Scripts/Networking/GuildChatConnection.cs')" />
+    <Compile Include="../../Human_Battle/Assets/Scripts/Networking/Dtos/ChatMessage.cs" Link="Client/ChatMessage.cs" Condition="Exists('../../Human_Battle/Assets/Scripts/Networking/GuildChatConnection.cs')" />
+    <Compile Include="../../Human_Battle/Assets/Scripts/Units/UnitDeck.cs" Link="Client/UnitDeck.cs" />
+    <ProjectReference Include="../HumanBattleServer/HumanBattleServer.csproj" />
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+</Project>
