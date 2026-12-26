@@ -1,0 +1,57 @@
+@host = http://localhost:5198
+@masterToken = REPLACE_WITH_MASTER_TOKEN
+@memberToken = REPLACE_WITH_MEMBER_TOKEN
+@guildId = 1
+@requestId = 1
+@memberUserId = 2
+
+### 길드 생성 (승인제)
+POST {{host}}/api/guild
+Authorization: Bearer {{masterToken}}
+Content-Type: application/json
+
+{ "name": "인간배틀", "joinMode": 1 }
+
+### 길드 목록
+GET {{host}}/api/guild?page=1&pageSize=20
+Authorization: Bearer {{memberToken}}
+
+### 가입 신청
+POST {{host}}/api/guild/{{guildId}}/join
+Authorization: Bearer {{memberToken}}
+
+### 내 가입 신청
+GET {{host}}/api/guild/requests/mine
+Authorization: Bearer {{memberToken}}
+
+### 길드장이 대기 신청 조회
+GET {{host}}/api/guild/requests
+Authorization: Bearer {{masterToken}}
+
+### 승인
+POST {{host}}/api/guild/requests/{{requestId}}/approve
+Authorization: Bearer {{masterToken}}
+
+### 내 길드 조회
+GET {{host}}/api/guild/me
+Authorization: Bearer {{memberToken}}
+
+### 거절
+POST {{host}}/api/guild/requests/{{requestId}}/reject
+Authorization: Bearer {{masterToken}}
+
+### 내 신청 취소
+POST {{host}}/api/guild/requests/mine/cancel
+Authorization: Bearer {{memberToken}}
+
+### 길드장 위임
+POST {{host}}/api/guild/members/{{memberUserId}}/transfer
+Authorization: Bearer {{masterToken}}
+
+### 강퇴
+POST {{host}}/api/guild/members/{{memberUserId}}/kick
+Authorization: Bearer {{masterToken}}
+
+### 탈퇴
+POST {{host}}/api/guild/leave
+Authorization: Bearer {{memberToken}}

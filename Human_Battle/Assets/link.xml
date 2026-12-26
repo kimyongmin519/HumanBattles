@@ -1,0 +1,5 @@
+<linker>
+  <assembly fullname="Assembly-CSharp">
+    <type fullname="Networking.Dtos.*" preserve="all" />
+  </assembly>
+</linker>

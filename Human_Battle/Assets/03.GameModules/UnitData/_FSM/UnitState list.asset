@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6851494daf17440bbaf3acd883c6d14e, type: 3}
+  m_Name: UnitState list
+  m_EditorClassIdentifier: Assembly-CSharp::Agents.FSM.StateListSO
+  generatePath: D:/UnityProject/Human_Battle/Assets/Scripts/Units
+  enumName: UnitStateEnum
+  states:
+  - {fileID: 11400000, guid: 174b6f3a00ad9a2488617ba03b929c53, type: 2}
+  - {fileID: 11400000, guid: 51ee7bda86fc5e64fbbc48263c8bba7e, type: 2}
